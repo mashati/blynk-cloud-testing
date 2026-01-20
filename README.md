@@ -18,13 +18,11 @@
 
 ```
 
-/scripts/    # Automated Selenium test scripts
+/scripts/          # Automated Selenium test scripts
 
-/videos/     # Screenshots and video demo evidence
+/videos/           # Screenshots \& video demo evidence
 
-/issues/     # (Optional) Test findings/issues documentation
-
-README.md    # This file
+README.md          # This file
 
 ```
 
@@ -34,7 +32,7 @@ README.md    # This file
 
 
 
-\## Test Cases and Steps
+\## Test Cases
 
 
 
@@ -58,11 +56,11 @@ README.md    # This file
 
 \- \*\*Evidence:\*\*  
 
-&nbsp; !\[Login page \& HTML](videos/MjkxNDUuNjQ1MDA4MjMxMjQ4MTc2ODkxODE3NDc3NA=.png)  
+&nbsp; !\[Login page filled \& HTML](videos/1\\ Log\\ in\\ .png)  
 
-&nbsp; !\[Login form](videos/login\_screen.png)  
+&nbsp; !\[Clean login](videos/login\_screen.png)  
 
-&nbsp; !\[Error output](videos/login\_error.png)
+&nbsp; !\[Login error](videos/login\_error.png)
 
 
 
@@ -88,9 +86,9 @@ README.md    # This file
 
 \- \*\*Evidence:\*\*  
 
-&nbsp; !\[Forgot password button inspected](videos/ODEyNDU2LjUwMTU4NDMyNjcxNzY4OTIxMjkxODg4.png)
+&nbsp; !\[Forgot password HTML](videos/2\\ Forgot\\ password.png)  
 
-&nbsp; !\[Forgot password reset page \& HTML](videos/ODI1NTM1LjU2MTcwMDE2MTkxNzY4OTE4MzMzMTQ2.png)
+&nbsp; !\[Forgot password error](videos/forgot\_password\_error.png)
 
 
 
@@ -156,8 +154,6 @@ README.md    # This file
 
 &nbsp;   ```
 
-&nbsp;  Final screenshots proof will be in `/videos/`
-
 
 
 ---
@@ -186,11 +182,11 @@ README.md    # This file
 
 \### Login Form \& HTML  
 
-!\[Login HTML](videos/MjkxNDUuNjQ1MDA4MjMxMjQ4MTc2ODkxODE3NDc3NA=.png)
+!\[Login HTML](videos/1 Log in .png)
 
 
 
-\### Login Page  
+\### Login Page (no error)  
 
 !\[Login page filled](videos/login\_screen.png)
 
@@ -202,15 +198,15 @@ README.md    # This file
 
 
 
-\### Forgot Password Button  
+\### Forgot Password Button \& HTML  
 
-!\[Forgot password button](videos/ODEyNDU2LjUwMTU4NDMyNjcxNzY4OTIxMjkxODg4.png)
+!\[Forgot password](videos/2 Forgot password.png)
 
 
 
-\### Forgot Password Page  
+\### Forgot Password Error  
 
-!\[Forgot password page](videos/ODI1NTM1LjU2MTcwMDE2MTkxNzY4OTE4MzMzMTQ2.png)
+!\[Forgot password error](videos/forgot\_password\_error.png)
 
 
 
@@ -223,18 +219,6 @@ README.md    # This file
 
 
 \- Masha Tyshchenko (@mashati)
-
-
-
----
-
-
-
-\## License
-
-
-
-See LICENSE.chromedriver and MIT for Selenium script usage.
 
 
 
